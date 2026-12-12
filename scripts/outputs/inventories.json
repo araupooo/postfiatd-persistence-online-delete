@@ -1,0 +1,520 @@
+{
+  "anchors": [
+    {
+      "file": "src/xrpld/nodestore/NodeObject.h",
+      "label": "NodeObjectType enum",
+      "line": 32
+    },
+    {
+      "file": "src/xrpld/nodestore/NodeObject.h",
+      "label": "NodeObject::keyBytes",
+      "line": 52
+    },
+    {
+      "file": "src/xrpld/nodestore/Types.h",
+      "label": "Status enum",
+      "line": 44
+    },
+    {
+      "file": "src/xrpld/nodestore/Database.h",
+      "label": "Database::store decl",
+      "line": 105
+    },
+    {
+      "file": "src/xrpld/nodestore/Database.h",
+      "label": "Database::earliestLedgerSeq",
+      "line": 222
+    },
+    {
+      "file": "src/xrpld/nodestore/Backend.h",
+      "label": "Backend::fetch decl",
+      "line": 97
+    },
+    {
+      "file": "src/xrpld/nodestore/DatabaseRotating.h",
+      "label": "DatabaseRotating::rotate decl",
+      "line": 52
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/EncodedBlob.h",
+      "label": "EncodedBlob ctor",
+      "line": 83
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/DecodedBlob.cpp",
+      "label": "DecodedBlob ctor",
+      "line": 30
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/codec.h",
+      "label": "nodeobject_compress",
+      "line": 222
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/codec.h",
+      "label": "nodeobject_decompress",
+      "line": 111
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/codec.h",
+      "label": "filter_inner",
+      "line": 318
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/Database.cpp",
+      "label": "Database ctor (earliest_seq)",
+      "line": 33
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/DatabaseRotatingImp.cpp",
+      "label": "DatabaseRotatingImp::rotate",
+      "line": 46
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/DatabaseRotatingImp.cpp",
+      "label": "DatabaseRotatingImp::fetchNodeObject",
+      "line": 149
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/ManagerImp.cpp",
+      "label": "ManagerImp::make_Backend",
+      "line": 45
+    },
+    {
+      "file": "src/xrpld/nodestore/detail/ManagerImp.cpp",
+      "label": "ManagerImp::find (iequals)",
+      "line": 101
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStore.h",
+      "label": "SHAMapStore::setCanDelete decl",
+      "line": 62
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStore.h",
+      "label": "SHAMapStore::minimumOnline decl",
+      "line": 99
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.h",
+      "label": "clampFetchDepth",
+      "line": 127
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.h",
+      "label": "setCanDelete impl",
+      "line": 137
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "SHAMapStoreImp ctor",
+      "line": 87
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "makeNodeStore",
+      "line": 165
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "copyNode",
+      "line": 251
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "run (rotation loop)",
+      "line": 289
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "readyToRotate",
+      "line": 330
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "clearSql",
+      "line": 550
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "clearPrior",
+      "line": 619
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "healthWait",
+      "line": 675
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "minimumOnline impl",
+      "line": 711
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "shouldAcquire",
+      "line": 75
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "LedgerMaster ctor",
+      "line": 101
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "haveLedger",
+      "line": 507
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "getFullValidatedRange",
+      "line": 569
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "getValidatedRange",
+      "line": 596
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "getEarliestFetch",
+      "line": 637
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "tryFill",
+      "line": 651
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "getCompleteLedgers",
+      "line": 1615
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "setLedgerRangePresent",
+      "line": 1779
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "clearPriorLedgers",
+      "line": 1799
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "fetchForHistory",
+      "line": 1825
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "doAdvance",
+      "line": 1940
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+      "label": "minSqlSeq",
+      "line": 2259
+    },
+    {
+      "file": "src/xrpld/app/ledger/InboundLedger.h",
+      "label": "InboundLedger::Reason",
+      "line": 45
+    },
+    {
+      "file": "src/xrpld/rpc/handlers/CanDelete.cpp",
+      "label": "doCanDelete RPC",
+      "line": 35
+    },
+    {
+      "file": "include/xrpl/basics/RangeSet.h",
+      "label": "prevMissing",
+      "line": 183
+    },
+    {
+      "file": "include/xrpl/protocol/HashPrefix.h",
+      "label": "HashPrefix enum",
+      "line": 55
+    }
+  ],
+  "backend_custom_code": 100,
+  "backend_factories": {
+    "MemoryFactory": "Memory",
+    "NuDBFactory": "NuDB",
+    "NullFactory": "none",
+    "RocksDBFactory": "RocksDB"
+  },
+  "backend_status": [
+    "ok",
+    "notFound",
+    "dataCorrupt",
+    "unknown",
+    "backendError",
+    "customCode"
+  ],
+  "batch_write_limit": 65536,
+  "batch_write_preallocation": 256,
+  "codec_types": {
+    "0": "Uncompressed",
+    "1": "lz4 compressed",
+    "2": "inner node compressed",
+    "3": "full inner node"
+  },
+  "config_profiles": {
+    "postfiatd-ai-devnet-full": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-ai-devnet-light": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "512",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-ai-devnet-medium": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "50000",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-devnet-full": {
+      "ledger_history": "full",
+      "node_db": {
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-devnet-light": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "512",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-devnet-medium": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "50000",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-example": {
+      "ledger_history": "full",
+      "node_db": {
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-mainnet-full": {
+      "ledger_history": "full",
+      "node_db": {
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-mainnet-light": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "512",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-mainnet-medium": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "50000",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-testnet-full": {
+      "ledger_history": "full",
+      "node_db": {
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-testnet-light": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "512",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    },
+    "postfiatd-testnet-medium": {
+      "ledger_history": null,
+      "node_db": {
+        "advisory_delete": "0",
+        "online_delete": "50000",
+        "path": "/var/lib/postfiatd/db/nudb",
+        "type": "NuDB"
+      }
+    }
+  },
+  "earliest_seq_default": 1,
+  "encoded_blob_prealloc_payload": 1024,
+  "encoded_blob_prefix_bytes": 9,
+  "fetch_depth_default": 1000000000,
+  "hash_prefixes": {
+    "batch": "BCH",
+    "credential": "CRD",
+    "innerNode": "MIN",
+    "leafNode": "MLN",
+    "ledgerMaster": "LWR",
+    "manifest": "MAN",
+    "paymentChannelClaim": "CLM",
+    "proposal": "PRP",
+    "transactionID": "TXN",
+    "txMultiSign": "SMT",
+    "txNode": "SND",
+    "txSign": "STX",
+    "validation": "VAL"
+  },
+  "inbound_reasons": [
+    "HISTORY",
+    "GENERIC",
+    "CONSENSUS"
+  ],
+  "inner_node_serialized_bytes": 525,
+  "input_files": [
+    "src/xrpld/nodestore/NodeObject.h",
+    "src/xrpld/nodestore/Types.h",
+    "src/xrpld/nodestore/Database.h",
+    "src/xrpld/nodestore/Backend.h",
+    "src/xrpld/nodestore/DatabaseRotating.h",
+    "src/xrpld/nodestore/detail/EncodedBlob.h",
+    "src/xrpld/nodestore/detail/DecodedBlob.cpp",
+    "src/xrpld/nodestore/detail/codec.h",
+    "src/xrpld/nodestore/detail/Database.cpp",
+    "src/xrpld/nodestore/detail/DatabaseRotatingImp.cpp",
+    "src/xrpld/nodestore/detail/ManagerImp.cpp",
+    "src/xrpld/nodestore/backend/MemoryFactory.cpp",
+    "src/xrpld/nodestore/backend/NuDBFactory.cpp",
+    "src/xrpld/nodestore/backend/NullFactory.cpp",
+    "src/xrpld/nodestore/backend/RocksDBFactory.cpp",
+    "src/xrpld/app/misc/SHAMapStore.h",
+    "src/xrpld/app/misc/SHAMapStoreImp.h",
+    "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+    "src/xrpld/app/ledger/LedgerMaster.h",
+    "src/xrpld/app/ledger/detail/LedgerMaster.cpp",
+    "src/xrpld/app/ledger/InboundLedger.h",
+    "src/xrpld/app/ledger/InboundLedgers.h",
+    "src/xrpld/app/ledger/Ledger.cpp",
+    "src/xrpld/app/ledger/AccountStateSF.cpp",
+    "src/xrpld/app/ledger/TransactionStateSF.cpp",
+    "src/xrpld/app/ledger/detail/BuildLedger.cpp",
+    "src/xrpld/app/ledger/detail/InboundLedger.cpp",
+    "src/xrpld/rpc/handlers/CanDelete.cpp",
+    "src/xrpld/core/Config.h",
+    "src/xrpld/core/detail/Config.cpp",
+    "include/xrpl/protocol/SystemParameters.h",
+    "include/xrpl/protocol/HashPrefix.h",
+    "include/xrpl/basics/RangeSet.h",
+    "cfg/postfiatd-example.cfg",
+    "cfg/postfiatd-mainnet-full.cfg",
+    "cfg/postfiatd-mainnet-medium.cfg",
+    "cfg/postfiatd-mainnet-light.cfg",
+    "cfg/postfiatd-testnet-full.cfg",
+    "cfg/postfiatd-testnet-medium.cfg",
+    "cfg/postfiatd-testnet-light.cfg",
+    "cfg/postfiatd-devnet-full.cfg",
+    "cfg/postfiatd-devnet-medium.cfg",
+    "cfg/postfiatd-devnet-light.cfg",
+    "cfg/postfiatd-ai-devnet-full.cfg",
+    "cfg/postfiatd-ai-devnet-medium.cfg",
+    "cfg/postfiatd-ai-devnet-light.cfg"
+  ],
+  "key_bytes": 32,
+  "ledger_fetch_size_by_node_size": [
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "ledger_history_default": 256,
+  "ledger_master_constants": {
+    "fetch_pack_cache_age_s": 45,
+    "fetch_pack_cache_entries": 65536,
+    "max_ledger_age_acquire_min": 1,
+    "max_ledger_difference": 1000000,
+    "max_ledger_gap": 100,
+    "max_write_load_acquire": 8192
+  },
+  "node_object_types": {
+    "hotACCOUNT_NODE": 3,
+    "hotDUMMY": 512,
+    "hotLEDGER": 1,
+    "hotTRANSACTION_NODE": 4,
+    "hotUNKNOWN": 0
+  },
+  "online_delete_constants": {
+    "age_threshold_s_default": 60,
+    "back_off_ms_default": 100,
+    "backend_prefix": "postfiatdb",
+    "check_health_interval": 1000,
+    "delete_batch_default": 100,
+    "delete_interval_default": 0,
+    "minimum_deletion_interval": 256,
+    "minimum_deletion_interval_standalone": 8,
+    "recovery_wait_s_default": 5,
+    "state_db_name": "state"
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "rq_bundle_default": 4,
+  "store_sites": [
+    {
+      "file": "src/xrpld/app/ledger/detail/InboundLedger.cpp",
+      "label": "ledger header (node-store copy on acquire)",
+      "line": 278
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/BuildLedger.cpp",
+      "label": "state nodes (flushDirty)",
+      "line": 71
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/BuildLedger.cpp",
+      "label": "tx nodes (flushDirty)",
+      "line": 72
+    },
+    {
+      "file": "src/xrpld/app/ledger/AccountStateSF.cpp",
+      "label": "state nodes (sync filter)",
+      "line": 33
+    },
+    {
+      "file": "src/xrpld/app/ledger/TransactionStateSF.cpp",
+      "label": "tx nodes (sync filter)",
+      "line": 37
+    },
+    {
+      "file": "src/xrpld/app/ledger/Ledger.cpp",
+      "label": "genesis state flush",
+      "line": 247
+    },
+    {
+      "file": "src/xrpld/app/misc/SHAMapStoreImp.cpp",
+      "label": "rotation rescue re-store",
+      "line": 274
+    }
+  ]
+}
